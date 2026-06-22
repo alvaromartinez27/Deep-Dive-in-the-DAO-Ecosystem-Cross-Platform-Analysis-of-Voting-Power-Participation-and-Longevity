@@ -1,0 +1,44 @@
+# Data files (too large for GitHub)
+*.csv
+*.zip
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PDF files (thesis documents, not part of the code)
+*.pdf
+
+# Old notebook versions and backups
+*BACKUP*
+*_BACKUP*
+*copia*
+*copy*
+Analisis DAOs.ipynb
+DAO Ecosystem Analysis Paper.ipynb
+DAO Ecosystem Analysis Paper 2.ipynb
+DAO Ecosystem Analysis Paper 2 copyyy.ipynb
+Ecosistema DAOs V4.ipynb
+Ecosistema_DAOs_V5.ipynb
+Ecosistema_DAOs_V5_1.ipynb
+IMPORTANTE Ecosistema DAOs.ipynb
+
+# Temporary scripts
+inspect_nb.py
+clean_notebook.py
+clean_notebook_2.py
+
+# Text files (session logs)
+*.txt
+
+# Papers directory
+Papers/
